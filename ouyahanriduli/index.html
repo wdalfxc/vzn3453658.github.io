@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧亚韩日独立站免费_跨境建站工具_免费独立站平台</title>
+<meta name="description" content="欧亚韩日独立站免费建站服务，覆盖欧洲、亚洲、韩国、日本跨境独立站搭建，提供免费建站工具、多语言站点与海外支付物流方案。">
+<meta name="keywords" content="欧亚韩日独立站免费,免费独立站,跨境独立站,独立站建站,韩日独立站">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="欧亚韩日独立站免费_跨境建站工具_免费独立站平台">
+<meta property="og:description" content="欧亚韩日独立站免费建站服务，覆盖欧洲、亚洲、韩国、日本跨境独立站搭建。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1c5d99;
+  --brand-2:#0e7c86;
+  --brand-3:#2aa198;
+  --accent:#f0a500;
+  --ink:#12202e;
+  --ink-2:#3b4a5a;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,32,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;flex:none;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.93rem;font-weight:500;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:#eaf2f9;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .85rem;font-size:.9rem;cursor:pointer
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 1.2rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow)
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .6rem;border-bottom:1px solid #f0f5f9}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f3f6b 0%,#1c5d99 45%,#0e7c86 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem)
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:720px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.3;margin:.2rem 0 1rem;font-weight:800}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.95rem,1.4vw,1.06rem);margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--accent);color:#14202c}
+.btn-primary:hover{background:#ffb92e;transform:translateY(-2px);box-shadow:0 10px 22px rgba(240,165,0,.34);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none}
+.hero-fig{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(4,20,36,.35);border:1px solid rgba(255,255,255,.25)
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats span{font-size:.84rem;color:rgba(255,255,255,.82)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-fig{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.2rem 0 .7rem;font-weight:800;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--brand-2);font-weight:700;font-size:.84rem;letter-spacing:.1em;text-transform:uppercase}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1024px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.g4,.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(18,32,46,.14);border-color:#b9d2e6}
+.card h3{margin:.6rem 0 .5rem;font-size:1.07rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0 0}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f1fa,#d5edf0);color:var(--brand);font-weight:800
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:.2s
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.4rem;margin-left:auto;flex-wrap:wrap
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:180px;
+  font-family:inherit;background:#fff;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand)}
+.hint{font-size:.86rem;color:var(--brand-2);margin:.2rem 0 1rem;min-height:1.3em}
+
+/* market table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:620px}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid #eef4f9}
+th{background:#eef5fb;color:var(--brand);font-size:.86rem;letter-spacing:.03em}
+tbody tr:hover{background:#f7fbfe}
+tbody tr:last-child td{border-bottom:0}
+
+/* list steps */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1.1rem 1.2rem 1.1rem 3.4rem;box-shadow:var(--shadow)
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1.05rem;width:28px;height:28px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:700
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  font-family:inherit;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:#f3f9fd}
+.faq-q span{color:var(--brand-2);transition:transform .2s;flex:none}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* article cards */
+.art{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.art img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.art-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.art-meta{font-size:.8rem;color:var(--brand-2);font-weight:600;letter-spacing:.03em}
+.art h3{font-size:1.03rem;margin:.5rem 0 .45rem}
+.art p{font-size:.92rem;flex:1}
+.art-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:#ffe9e5;border-color:#ffb3a7;color:#c0392b}
+.mini.saved{background:#e6f2ff;border-color:#9cc7f0;color:var(--brand)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#123a5e,#0e7c86);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#0f2233;color:#c7d6e4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.5rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.97rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.42rem}
+footer a{color:#c7d6e4;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-about p{font-size:.9rem;color:#9fb6c9;margin:.5rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea6bb
+}
+.foot-bottom a{font-size:.82rem}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(28,93,153,.4);opacity:0;pointer-events:none;transition:.25s
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:0 12px 30px rgba(0,0,0,.25)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* prose */
+.prose p{color:var(--ink-2);margin:.7rem 0}
+.prose h3{margin:1.6rem 0 .5rem;font-size:1.1rem}
+.hl{background:linear-gradient(transparent 62%,#ffe08a 62%);padding:0 .12em}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="欧亚韩日独立站免费 首页">
+      <span class="logo-mark" aria-hidden="true">欧</span>
+      <span>欧亚韩日独立站免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#offers">免费权益</a>
+      <a href="#markets">区域站点</a>
+      <a href="#build">建站流程</a>
+      <a href="#cases">实战案例</a>
+      <a href="#news">行业观察</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">欧洲 · 亚洲 · 韩国 · 日本 一站覆盖</span>
+        <h1>欧亚韩日独立站免费建站，让跨境品牌自己掌握流量</h1>
+        <p>面向欧洲、亚洲、韩国与日本市场的独立站免费方案：多语言前台、本地化支付、海外仓物流接口与合规提示同步交付。零技术门槛起步，先跑通首单，再按业务增长升级。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#offers">查看免费权益</a>
+          <a class="btn btn-ghost" href="#build">了解建站流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4</b><span>覆盖区域市场</span></div>
+          <div><b>28</b><span>可选站点语言</span></div>
+          <div><b>0元</b><span>建站起步成本</span></div>
+          <div><b>7×24</b><span>技术值守支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="跨境电商团队在电脑前规划欧亚韩日独立站方案" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="offers">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">免费权益</span>
+        <h2>欧亚韩日独立站免费版包含什么</h2>
+        <p>免费不等于缩水。我们把跨境独立站最花钱的几项能力前置开放，让中小团队在验证阶段就能跑完整闭环，而不是先付一笔成本再试错。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">站</div>
+          <h3>独立站点与主域名</h3>
+          <p>赠送独立站店铺空间与二级域名，可绑定自有域名，页面自定义、导航与页脚结构自由调整，品牌资产完全归属自己。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">语</div>
+          <h3>多语言自动切换</h3>
+          <p>英文、韩文、日文、德文、法文等站点语言按地区自动匹配，货币与单位跟随访客所在地显示，减少询盘流失。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">付</div>
+          <h3>海外支付通道接入</h3>
+          <p>支持主流信用卡与本地电子钱包配置指引，结算周期与费率透明展示，助力欧亚韩日独立站免费起量阶段顺利收款。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">流</div>
+          <h3>物流与海外仓对接</h3>
+          <p>对接多家国际物流与海外仓接口，运费模板按国家分区计算，下单即生成跟踪号，售后物流信息同步到订单页。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">搜</div>
+          <h3>SEO基础配置</h3>
+          <p>标题、描述、结构化数据与站点地图自动生成，帮助独立站在搜索引擎中获得基础收录，长期沉淀自然流量。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">数</div>
+          <h3>数据看板与转化追踪</h3>
+          <p>访客来源、加购率、弃单率与客单价一屏掌握，支持埋点事件，先看清问题，再优化页面与投放。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">合</div>
+          <h3>合规与隐私提示</h3>
+          <p>内置 Cookie 同意、隐私政策模板与退货政策栏目，覆盖欧洲通用数据保护要求与亚洲常见合规检查点。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">服</div>
+          <h3>中文技术值守支持</h3>
+          <p>建站过程中遇到模板、接口、支付问题可通过工单与在线渠道获取支持，新手也能按清单逐步完成上线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="markets">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">区域站点</span>
+        <h2>四个重点市场的独立站适配要点</h2>
+        <p>同样一套独立站系统，落到不同区域要面对不同的语言习惯、支付偏好与消费节奏。下表整理了欧亚韩日独立站免费方案在各市场的配置建议。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-999px">欧亚韩日独立站在不同区域市场的适配建议</caption>
+          <thead>
+            <tr>
+              <th scope="col">区域</th>
+              <th scope="col">主推语言</th>
+              <th scope="col">支付偏好</th>
+              <th scope="col">站点适配重点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">欧洲</th>
+              <td>英文 / 德文 / 法文</td>
+              <td>信用卡、本地银行转账</td>
+              <td>清晰的退换货政策、增值税提示与 Cookie 选项目录是建立信任的关键</td>
+            </tr>
+            <tr>
+              <th scope="row">亚洲泛市场</th>
+              <td>英文 / 印尼文 / 越南文</td>
+              <td>电子钱包、货到付款</td>
+              <td>移动端页面加载速度优先，商品说明需简洁、图片为大</td>
+            </tr>
+            <tr>
+              <th scope="row">韩国</th>
+              <td>韩文（含简体切换）</td>
+              <td>本地卡组织、即时转账</td>
+              <td>韩文商品名与规格必须精准，客服响应时间直接决定复购</td>
+            </tr>
+            <tr>
+              <th scope="row">日本</th>
+              <td>日文（敬语风格校对）</td>
+              <td>便利店付款、信用卡</td>
+              <td>细节说明、配送时效与包装描述越具体，转化越稳定</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="prose" style="max-width:900px">
+        <p>在欧洲市场，独立站的价值在于把品牌故事与产品细节讲完整，而不是和平台比价。页面结构建议采用「品牌介绍—场景展示—规格参数—物流与售后」的顺序，让访客在决定下单前把疑问解决掉。韩日市场则更注重服务细节与页面语感，翻译稿件务必由母语者校对，避免机械译文削弱信任。</p>
+        <p>很多团队在起步阶段同时开通四五个区域站点，结果每个站点内容都很单薄。<span class="hl">更稳妥的做法是先跑通一个主战场</span>，把商品页、物流模板与客服话术打磨成熟，再复制到其他区域。欧亚韩日独立站免费方案的站点结构支持一键复制，复制后再调整语言与运费分区即可，能明显缩短二次上线的周期。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="build">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">建站流程</span>
+        <h2>从注册到首单，五个阶段完成独立站上线</h2>
+        <p>按下面的顺序推进，通常七到十四天可以完成一个可对外投放的独立站。每个阶段都有明确的验收点，避免做完页面却跑不通交易。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>注册站点并选择初始模板</h3>
+          <p>完成账号创建后选择与品类匹配的展示型或销售型模板，先确定首页结构与主导航栏，再进入商品录入。模板不是最终形态，后续可以在品牌色与版式上做二次调整。</p>
+        </article>
+        <article class="step">
+          <h3>配置语言、货币与运费分区</h3>
+          <p>按目标市场开启站点语言，设置对应货币显示规则与运费分区。欧洲与韩日市场的运费结构差异较大，建议提前核对首重、续重和偏远地区加价条款。</p>
+        </article>
+        <article class="step">
+          <h3>接入支付与物流接口</h3>
+          <p>按平台指引完成支付通道资料提交，同时绑定物流商账号以获取真实运单号。测试环节务必走一遍真实小额支付，确认订单状态、退款与通知邮件均正常。</p>
+        </article>
+        <article class="step">
+          <h3>打磨商品页与信任要素</h3>
+          <p>补齐商品主图、规格参数、使用场景与常见问答，同时把退换货政策、隐私政策与联系方式放到醒目位置。信任要素越完整，转化率越高，也能降低后续售后沟通成本。</p>
+        </article>
+        <article class="step">
+          <h3>上线前自检与基础推广</h3>
+          <p>检查移动端显示、页面加载速度、表单提交与站点地图收录情况，随后开始小预算投放或内容分发。首周重点观察加购率与弃单率，据此调整商品页与运费策略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">实战案例</span>
+        <h2>他们如何用免费独立站跑出第一笔海外订单</h2>
+        <p>以下案例来自不同品类的跨境卖家，重点展示选品定位、站点结构与运营节奏上的具体做法。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="eu">欧洲</button>
+        <button class="tag" data-filter="kr">韩国</button>
+        <button class="tag" data-filter="jp">日本</button>
+        <button class="tag" data-filter="asia">亚洲</button>
+        <div class="search-box">
+          <label for="caseSearch" class="sr-only" style="position:absolute;left:-999px">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="caseHint">共 6 个案例，可按区域筛选或输入关键词搜索。</p>
+      <div class="grid g3" id="caseGrid">
+        <article class="card" data-region="eu" data-text="德国 家居收纳 多语言 欧洲">
+          <div class="icon" aria-hidden="true">欧</div>
+          <h3>德国站：家居收纳品类</h3>
+          <p>以德文站点为主，页面上方突出免运费门槛与七天退换说明。上线六周，自然搜索带来的询盘占比逐步提升，客单价稳定在 60 欧元区间。</p>
+        </article>
+        <article class="card" data-region="kr" data-text="韩国 美妆工具 韩文 客服">
+          <div class="icon" aria-hidden="true">韩</div>
+          <h3>韩国站：美妆工具品类</h3>
+          <p>商品名为母语者校对版本，客服话术围绕配送时效与使用说明展开。站点在移动端的浏览深度明显高于其他终端，复购率保持稳定。</p>
+        </article>
+        <article class="card" data-region="jp" data-text="日本 户外小件 日文 细节">
+          <div class="icon" aria-hidden="true">日</div>
+          <h3>日本站：户外小件品类</h3>
+          <p>页面强调材质说明与包装细节，配送时间精确到工作日。上线后弃单率持续下降，站内搜索关键词集中在规格与尺寸相关词。</p>
+        </article>
+        <article class="card" data-region="asia" data-text="东南亚 电子配件 电子钱包 移动端">
+          <div class="icon" aria-hidden="true">亚</div>
+          <h3>东南亚泛市场：电子配件</h3>
+          <p>移动端页面精简为三段结构，主图与价格首屏可见。接入电子钱包后结算流程缩短，首月完成多国小额订单验证。</p>
+        </article>
+        <article class="card" data-region="eu" data-text="法国 香氛 护肤 英语 法语">
+          <div class="icon" aria-hidden="true">法</div>
+          <h3>法国站：香氛与护肤</h3>
+          <p>品牌故事与成分说明占据页面核心位置，配合真实拍摄的场景图。内容页带来的流量转化为订阅名单，为后续新品上市积累资源。</p>
+        </article>
+        <article class="card" data-region="jp" data-text="日本 文具 礼赠 礼盒">
+          <div class="icon" aria-hidden="true">礼</div>
+          <h3>日本站：文具与礼赠</h3>
+          <p>设置礼品包装选项与留言卡片功能，页面对包装方式做了图文说明。节假日前的订单集中度较高，站点提前准备了库存与客服排班。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">行业观察</span>
+        <h2>独立站运营笔记与跨境资讯</h2>
+        <p>围绕欧亚韩日独立站免费的落地经验，整理几篇近期值得关注的观察，涵盖流量结构、转化优化与售后管理。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card art">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=700&q=70" alt="运营人员在翻阅跨境独立站数据分析报表" width="700" height="394" loading="lazy">
+          <div class="art-body">
+            <span class="art-meta">流量结构 · 12月2日</span>
+            <h3>独立站流量不能只靠投放</h3>
+            <p>付费流量能快速验证商品，但长期成本会持续走高。站点内容页与商品页的搜索收录，是压低获客成本的稳定手段。建议每周固定产出两篇与产品相关的使用指南。</p>
+            <div class="art-actions">
+              <button class="mini js-like" data-count="128">👍 128</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card art">
+          <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=700&q=70" alt="跨境卖家在讨论韩国与日本市场的本地化支付方案" width="700" height="394" loading="lazy">
+          <div class="art-body">
+            <span class="art-meta">支付本地化 · 12月1日</span>
+            <h3>韩日市场支付体验的三个细节</h3>
+            <p>结算页语言、货币符号与错误提示文案，都会影响用户是否愿意继续支付。把失败提示改成用户看得懂的语言，往往比增加支付方式更有效。</p>
+            <div class="art-actions">
+              <button class="mini js-like" data-count="96">👍 96</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card art">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=70" alt="物流仓库工作人员正在打包发往欧洲的跨境包裹" width="700" height="394" loading="lazy">
+          <div class="art-body">
+            <span class="art-meta">履约管理 · 11月29日</span>
+            <h3>欧洲站的配送承诺怎么写</h3>
+            <p>过短时效承诺会抬高投诉率，过长则会流失订单。按目的国分组给出区间时效，并说明节假日与偏远地区差异，是当前较稳妥的写法。</p>
+            <div class="art-actions">
+              <button class="mini js-like" data-count="74">👍 74</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于免费独立站，你可能想知道的</h2>
+        <p>以下问题整理自建站咨询中高频出现的疑问，涉及费用边界、域名归属、数据与合规等。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧亚韩日独立站免费方案真的不收建站费吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">建站空间、基础模板、多语言配置与基础数据看板免费提供。可能产生费用的是域名注册、部分高级模板、支付通道费率与第三方物流运费，这些均按实际使用单独结算，页面上会明确的标注。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费站点可以绑定自己的域名吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。系统提供二级域名用于快速测试，验证后再把自有域名解析到站点即可。域名所有权始终归你，若后续迁移到其他系统，域名可自由随身带走。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能同时开欧洲和日韩多个站点吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">支持多站点结构，并可从已成熟的站点一键复制页面与商品资料。建议先跑通一个主市场，再逐步复制，避免内容分散导致每个站点投入不足。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">商品数据与客户数据归谁所有？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">商品资料、订单记录与客户信息归属店铺所有者。平台支持导出功能，方便团队做客户维护与数据分析，不必担心数据被锁定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不会写代码能做站点优化吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">常规的页面排版、商品上架、运费模板与活动设置都可以通过可视化界面完成。系统同时提供基础标题与描述配置项，按提示填写即可满足收录需要。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">上线后遇到技术问题如何处理？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">可通过工单与在线支持渠道提交问题，常见故障有自助排查文档。支付、物流接口类问题建议同时提供订单号与提示截图，可以加快定位速度。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="kicker" style="color:#8ed4d8">开始行动</span>
+          <h2>用免费独立站验证你的欧亚韩日市场想法</h2>
+          <p>不必等到预算充足。先建一个能成交的站点，把商品、物流与客服跑通，再决定在哪个区域加大投入，这是当前跨境卖家更稳妥的路径。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn btn-primary" id="ctaBtn">获取免费建站清单</button>
+          <button class="btn btn-ghost" id="shareBtn">分享本页给团队</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>欧亚韩日独立站免费</h4>
+        <p>面向跨境卖家的独立站建站与运营支持服务，覆盖欧洲、亚洲、韩国与日本市场，帮助中小团队以更低成本完成品牌出海的第一步。</p>
+      </div>
+      <div>
+        <h4>站点内容</h4>
+        <ul>
+          <li><a href="#offers">免费权益</a></li>
+          <li><a href="#markets">区域站点</a></li>
+          <li><a href="#build">建站流程</a></li>
+          <li><a href="#cases">实战案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>运营支持</h4>
+        <ul>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">支付与物流</a></li>
+          <li><a href="#offers">数据看板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合规与服务</h4>
+        <ul>
+          <li><a href="#faq">隐私政策说明</a></li>
+          <li><a href="#faq">退换货政策模板</a></li>
+          <li><a href="#faq">客服响应时效</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧亚韩日独立站免费 · 跨境独立站建站与运营支持</span>
+      <span>免费独立站 · 多语言站点 · 海外支付物流对接</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧亚韩日独立站免费",
+  "description":"欧亚韩日独立站免费建站服务，覆盖欧洲、亚洲、韩国、日本跨境独立站搭建，提供免费建站工具、多语言站点与海外支付物流方案。",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"欧亚韩日独立站免费",
+    "url":"https://www.example.com/"
+  }
+}
+</script>
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.innerHTML=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.innerHTML='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 案例筛选 + 搜索 */
+  var tags=document.querySelectorAll('.tag');
+  var cards=document.querySelectorAll('#caseGrid .card');
+  var searchInput=document.getElementById('caseSearch');
+  var hint=document.getElementById('caseHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchRegion=(currentFilter==='all'||card.dataset.region===currentFilter);
+      var text=(card.dataset.text+' '+card.textContent).toLowerCase();
+      var matchKw=(kw===''||text.indexOf(kw)>-1);
+      var show=matchRegion&&matchKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    if(visible===0){
+      hint.textContent='没有找到匹配的案例，换一个关键词或切换区域试试。';
+    }else if(kw!==''){
+      hint.textContent='找到 '+visible+' 个与「'+searchInput.value.trim()+'」相关的案例。';
+    }else{
+      hint.textContent='共 '+visible+' 个案例，可按区域筛选或输入关键词搜索。';
+    }
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      currentFilter=t.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10)||0;
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      btn.dataset.count=n;
+      btn.textContent=(liked?'👍 ':'👍 ')+n;
+      if(liked) showToast('已点赞，感谢支持');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    function fallbackCopy(text){
+      var ta=document.createElement('textarea');
+      ta.value=text;ta.style.position='fixed';ta.style.left='-999px';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);
+      showToast('链接已复制，可直接发送给团队');
+    }
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){fallbackCopy(url);});
+    }else if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可直接发送给团队');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+
+  /* CTA 清单提示 */
+  document.getElementById('ctaBtn').addEventListener('click',function(){
+    showToast('建站清单已准备：域名→语言→支付→物流→自检');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
